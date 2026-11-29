@@ -10,3 +10,9 @@ __pycache__/
 
 # Environment variables
 .env
+
+# Testing cache
+.pytest_cache/
+
+# Generated datasets
+data/processed/
