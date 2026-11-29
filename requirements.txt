@@ -1,2 +1,18 @@
+# Data manipulation
+numpy
+pandas
 
+# Scientific computing
+scipy
+
+# Machine Learning
+scikit-learn
+
+# Data visualization
+matplotlib
+seaborn
+
+# Jupyter environment
+jupyter
+ipykernel
 
